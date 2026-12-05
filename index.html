@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Marzia Rezai — computer science student and aspiring software engineer.">
+  <title>Marzia Rezai | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">MR<span>.</span></a>
+      <button class="menu-button" id="menuButton" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="pulse"></span> WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Marzia Rezai</span>.</h1>
+        <h2>Aspiring Software Engineer</h2>
+        <p class="intro">I'm a computer science student interested in web development, programming, and artificial intelligence. I enjoy learning new technologies and building useful digital experiences.</p>
+        <div class="hero-buttons">
+          <a class="button primary" href="#projects">Explore My Work <span>↗</span></a>
+          <a class="button outline" href="#contact">Get in Touch</a>
+        </div>
+        <div class="social-links">
+          <!-- Replace # with your real profile links -->
+          <a href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="#" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Decorative code illustration">
+        <div class="glow glow-blue"></div>
+        <div class="glow glow-purple"></div>
+        <div class="code-window">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>about-marzia.js</span></div>
+          <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Marzia Rezai"</span>,
+  interests: [
+    <span class="code-green">"Web Development"</span>,
+    <span class="code-green">"programming</span>
+    <span class="code-green">"Artificial Intelligence"</span>,
+    <span class="code-green">"Computer Science"</span>
+  ],
+  mindset: <span class="code-green">"Always learning"</span>
+};</code></pre>
+        </div>
+        <div class="float-label label-one">✦ Curious mind</div>
+        <div class="float-label label-two">&lt; Learn · Build · Grow /&gt;</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-title"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>About <span>Me</span></h2></div>
+      <div class="about-box">
+        <div class="about-symbol">MR<span>.</span></div>
+        <div>
+          <h3>Curious mind. Ambitious goals.</h3>
+          <p>I'm developing my skills in computer applications and software development. I'm especially interested in technology that makes learning and everyday life easier. My goal is to keep growing as a developer and create meaningful projects that can help people.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="education">
+      <div class="container">
+        <div class="section-title"><p class="eyebrow">MY LEARNING JOURNEY</p><h2>Education & <span>Learning</span></h2></div>
+        <div class="timeline">
+          <article class="timeline-card">
+            <span class="timeline-dot"></span><p class="mini-label">2026 — PRESENT</p>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Indira Gandhi National Open University (IGNOU)</p>
+            <p class="muted">Currently studying</p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-dot"></span><p class="mini-label">HIGH SCHOOL</p>
+            <h3>High School Graduate</h3>
+            <p>Add your school name and graduation year here.</p>
+            <p class="muted"> I have studet in Tahir Model High school that is located on Pakistan.</p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-dot"></span><p class="mini-label">CONTINUOUS LEARNING</p>
+            <h3>Online Courses & Training</h3>
+            <p>Professional learning in web development, programming, and technology.</p>
+            <p class="muted">Add course names and dates as you confirm them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-title"><p class="eyebrow">TOOLS I'M LEARNING</p><h2>My <span>Skills</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Web Development</h3><p>HTML · CSS · JavaScript · React basics</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>Programming</h3><p>Python · Programming fundamentals</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>Developer Tools</h3><p>Visual Studio Code · GitHub</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>Technology Interests</h3><p>Artificial Intelligence · Data Science</p></article>
+      </div>
+      <p class="note">Tip: Keep only the skills you can explain or demonstrate in a project.</p>
+    </section>
+
+    <section class="section section-tint" id="projects">
+      <div class="container">
+        <div class="section-title"><p class="eyebrow">SOME THINGS I'VE BUILT</p><h2>Featured <span>Projects</span></h2></div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-icon">⌘</div><p class="mini-label">WEB DEVELOPMENT</p>
+            <h3>Personal Portfolio</h3><p>A responsive website to introduce my background, skills, learning journey, and projects.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a class="project-link" href="#">View project ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">◈</div><p class="mini-label">FRONT-END DEVELOPMENT</p>
+            <h3>React Calculator</h3><p>A calculator project created while practising React, components, and front-end development.</p>
+            <div class="tags"><span>React</span><span>JavaScript</span><span>Vite</span></div>
+            <a class="project-link" href="https://github.com/marzia-debug/my-calculator.git">View project ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">✧</div><p class="mini-label">PROJECT CONCEPT</p>
+            <h3>ScholarWay</h3><p>ScholarWay is a web platform designed to help students discover scholorship oportunities from different countries and universities.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div>
+            <a class="https://scholarway-netlifyapp.netlify.app" href="#contact"> View Project ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="certificates">
+      <div class="section-title"><p class="eyebrow">MILESTONES & TRAINING</p><h2>Certificates & <span>Achievements</span></h2></div>
+      <div class="certificate-list">
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Meta Front-End Developer</h3><p> Coursera/ Meta.Professional learning/credly badge</p></div><span class="completed">Completed</span></article>
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Meta Back-End Developer</h3><p> Coursera/ Meta.Professional learning/credly badge</p></div><span class="completed">Completed</span></article>
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Meta Full-Stack Engineer</h3><p>Coursera/ Meta·Professional learning / Credly badge</p></div><span class="completed">Completed</span></article>
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Digital Literacy & AI</h3><p>University of Central Asia(UCA) / AWAKE learning program</p></div><span class="completed">Completed</span></article>
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Data Analytics</h3><p>University of Central Asia(UCA) / AWAKE learning program</p></div><span class="completed">Completed</span></article>
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Cybersecurity</h3><p>University of Central Asia(UCA) / AWAKE learning program</p></div><span class="completed">Completed</span></article>
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Digital Marketing</h3><p>University of Central Asia(UCA) / AWAKE learning program</p></div><span class="completed">Completed</span></article>
+        <article class="certificate"><div class="certificate-icon"></div><div><h3>Computer Science 101</h3><p>FFFI & AEWA/ THE ALLIANCE FOR THE EDUCATION OF WOMAN IN AFGHANISTAN</p></div><span class="completed">Completed</span></article>
+        
+      </div>
+      <p class="note">Before publishing, check each certificate's official title and add a verification link if available.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-content">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have an opportunity<br>or idea? <span>Let's talk.</span></h2>
+        <p>I'm interested in learning, collaborating, and connecting with people in technology.</p>
+        <a class="button email-button" href="marziarezai0099@gmail.com">Email Me ↗</a>
+        <div class="contact-links"><a href="#" target="_blank" rel="noopener">LinkedIn</a><a href="#" target="_blank" rel="noopener">GitHub</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-content"><a class="logo" href="#home">MR<span>.</span></a><p>Designed & built by Marzia Rezai · <span id="year"></span></p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
